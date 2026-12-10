@@ -1,9 +1,17 @@
 class Solution {
 public:
-   int findMax(int arr[], int i, int n){
+  
 
-    if(i==n){
-      
-    }
-   }
+       int Twosum(vector<int>&nums,int target){
+
+         for(int i=0; i<nums.size(); i++){
+
+            if(nums[i] == target){
+
+               return nums ;
+            }
+         }
+
+
+       }
 };
